@@ -1,0 +1,907 @@
+{
+  "id": "a5e08d47-e00d-44c7-a2fe-7f2635bb8e6e",
+  "version": "2.0",
+  "name": "sree1",
+  "url": "http://www.calculator.com",
+  "tests": [{
+    "id": "24eecb46-922f-4843-b831-d337aa241a28",
+    "name": "sree2",
+    "commands": [{
+      "id": "a3761975-6a1e-4483-9d2a-cb544d20e2a6",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f4ddfa5e-53fa-4ef3-a0bc-0185327067a8",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1294x741",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "50c60116-014f-4be8-b870-10a79839c8e0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.blue:nth-child(4)",
+      "targets": [
+        ["css=.blue:nth-child(4)", "css:finder"],
+        ["xpath=//input[@value='9']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[3]", "xpath:idRelative"],
+        ["xpath=//div[8]/input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a5f0620c-f6ef-48c4-80f0-5db148f789a8",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(11)",
+      "targets": [
+        ["css=.button:nth-child(11)", "css:finder"],
+        ["xpath=//input[@value='6']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[7]", "xpath:idRelative"],
+        ["xpath=//input[7]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d7f0d69b-e4fc-4e2b-ab40-503efb0ecd1b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(18)",
+      "targets": [
+        ["css=.button:nth-child(18)", "css:finder"],
+        ["xpath=//input[@value='3']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[13]", "xpath:idRelative"],
+        ["xpath=//input[13]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "63a220ab-9af1-49a3-a93f-9d47543f0c56",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(22)",
+      "targets": [
+        ["css=.button:nth-child(22)", "css:finder"],
+        ["xpath=//input[@value='AC']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[16]", "xpath:idRelative"],
+        ["xpath=//input[16]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "613cd534-13f8-489d-b9e1-b8b542e24e9e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.blue:nth-child(4)",
+      "targets": [
+        ["css=.blue:nth-child(4)", "css:finder"],
+        ["xpath=//input[@value='9']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[3]", "xpath:idRelative"],
+        ["xpath=//div[8]/input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "80e6fcca-336e-4d03-b8ed-eff9c75968c5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(11)",
+      "targets": [
+        ["css=.button:nth-child(11)", "css:finder"],
+        ["xpath=//input[@value='6']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[7]", "xpath:idRelative"],
+        ["xpath=//input[7]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "46c00117-8fc5-4a71-856a-3787319527c5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(24)",
+      "targets": [
+        ["css=.button:nth-child(24)", "css:finder"],
+        ["xpath=(//input[@value='0'])[2]", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[18]", "xpath:idRelative"],
+        ["xpath=//input[18]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4b8f5151-c42f-4cfe-a774-977b55f10635",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(18)",
+      "targets": [
+        ["css=.button:nth-child(18)", "css:finder"],
+        ["xpath=//input[@value='3']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[13]", "xpath:idRelative"],
+        ["xpath=//input[13]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4bd31a5f-dc8b-4269-b17d-f4d075ee53ba",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(17)",
+      "targets": [
+        ["css=.button:nth-child(17)", "css:finder"],
+        ["xpath=//input[@value='2']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[12]", "xpath:idRelative"],
+        ["xpath=//input[12]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fbb58878-e36c-4c46-996d-6ffe4a2f72d7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(16)",
+      "targets": [
+        ["css=.button:nth-child(16)", "css:finder"],
+        ["xpath=//input[@value='1']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[11]", "xpath:idRelative"],
+        ["xpath=//input[11]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "060aa9fa-2e6c-4db3-8dc7-ce65b36b8a94",
+      "comment": "",
+      "command": "mouseDown",
+      "target": "css=.button:nth-child(9)",
+      "targets": [
+        ["css=.button:nth-child(9)", "css:finder"],
+        ["xpath=//input[@value='4']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[5]", "xpath:idRelative"],
+        ["xpath=//input[5]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b29a0698-f40e-4e37-ae9c-e2fd99bfd827",
+      "comment": "",
+      "command": "mouseUp",
+      "target": "css=div:nth-child(9)",
+      "targets": [
+        ["css=div:nth-child(9)", "css:finder"],
+        ["xpath=//div[@id='calcbuttons']/div[8]", "xpath:idRelative"],
+        ["xpath=//div[8]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "25b8977e-c0f5-4598-9259-484a4e89016a",
+      "comment": "",
+      "command": "click",
+      "target": "css=div:nth-child(9)",
+      "targets": [
+        ["css=div:nth-child(9)", "css:finder"],
+        ["xpath=//div[@id='calcbuttons']/div[8]", "xpath:idRelative"],
+        ["xpath=//div[8]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c6222fd2-ce32-400c-92b0-8dbf095e74db",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(11)",
+      "targets": [
+        ["css=.button:nth-child(11)", "css:finder"],
+        ["xpath=//input[@value='6']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[7]", "xpath:idRelative"],
+        ["xpath=//input[7]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "316e404c-2843-4d82-848d-42de01e3cf4a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(10)",
+      "targets": [
+        ["css=.button:nth-child(10)", "css:finder"],
+        ["xpath=//input[@value='5']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[6]", "xpath:idRelative"],
+        ["xpath=//input[6]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "647d64b1-0212-42af-a0ac-ce8a37e5f8f8",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(10)",
+      "targets": [
+        ["css=.button:nth-child(10)", "css:finder"],
+        ["xpath=//input[@value='5']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[6]", "xpath:idRelative"],
+        ["xpath=//input[6]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1913ea46-706e-46fc-88b8-f5c14276d3bb",
+      "comment": "",
+      "command": "doubleClick",
+      "target": "css=.button:nth-child(10)",
+      "targets": [
+        ["css=.button:nth-child(10)", "css:finder"],
+        ["xpath=//input[@value='5']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[6]", "xpath:idRelative"],
+        ["xpath=//input[6]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "da076fba-ec1b-4653-9e6c-00fbeef3bbd4",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(19)",
+      "targets": [
+        ["css=.button:nth-child(19)", "css:finder"],
+        ["xpath=//input[@value='+']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[14]", "xpath:idRelative"],
+        ["xpath=//input[14]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "52bc5054-63d0-4519-83c2-7ffb1e7017ac",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(18)",
+      "targets": [
+        ["css=.button:nth-child(18)", "css:finder"],
+        ["xpath=//input[@value='3']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[13]", "xpath:idRelative"],
+        ["xpath=//input[13]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "dc873fe5-c8ee-494b-b003-dae5871686ee",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(11)",
+      "targets": [
+        ["css=.button:nth-child(11)", "css:finder"],
+        ["xpath=//input[@value='6']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[7]", "xpath:idRelative"],
+        ["xpath=//input[7]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9ffcc62d-7cdf-449f-9141-8e1e6ca1827a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(12)",
+      "targets": [
+        ["css=.button:nth-child(12)", "css:finder"],
+        ["xpath=//input[@value='×']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[8]", "xpath:idRelative"],
+        ["xpath=//input[8]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b9bbbc48-e766-4486-a636-8ad514b27c16",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.button:nth-child(12)",
+      "targets": [
+        ["css=.button:nth-child(12)", "css:finder"],
+        ["xpath=//input[@value='×']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[8]", "xpath:idRelative"],
+        ["xpath=//input[8]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "261606e3-35c5-49f8-b1b3-cccc1f8257a9",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.button:nth-child(12)",
+      "targets": [
+        ["css=.button:nth-child(12)", "css:finder"],
+        ["xpath=(//input[@value='×'])[2]", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[8]", "xpath:idRelative"],
+        ["xpath=//input[8]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ab4d37d9-244d-45aa-9ff9-c1a1e49a22bd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(11)",
+      "targets": [
+        ["css=.button:nth-child(11)", "css:finder"],
+        ["xpath=//input[@value='6']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[7]", "xpath:idRelative"],
+        ["xpath=//input[7]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f61e3caa-a4e7-4d91-ac0f-41ad65f1c955",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(10)",
+      "targets": [
+        ["css=.button:nth-child(10)", "css:finder"],
+        ["xpath=//input[@value='5']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[6]", "xpath:idRelative"],
+        ["xpath=//input[6]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ad3a4303-83c4-42c9-9fa6-9e90b4e40da5",
+      "comment": "",
+      "command": "click",
+      "target": "css=#sqrt_btn > div",
+      "targets": [
+        ["css=#sqrt_btn > div", "css:finder"],
+        ["xpath=//div[@id='sqrt_btn']/div", "xpath:idRelative"],
+        ["xpath=//div[8]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bcc37eed-2f14-4689-b4a1-9e09dd92d490",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(10)",
+      "targets": [
+        ["css=.button:nth-child(10)", "css:finder"],
+        ["xpath=//input[@value='5']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[6]", "xpath:idRelative"],
+        ["xpath=//input[6]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "27ae085d-2494-4b87-b509-998dcd74e454",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(15)",
+      "targets": [
+        ["css=.button:nth-child(15)", "css:finder"],
+        ["xpath=//input[@value=' C ']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[10]", "xpath:idRelative"],
+        ["xpath=//input[10]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f30c895c-adac-46eb-874b-99c73761bf84",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(15)",
+      "targets": [
+        ["css=.button:nth-child(15)", "css:finder"],
+        ["xpath=//input[@value=' C ']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[10]", "xpath:idRelative"],
+        ["xpath=//input[10]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cff5eb98-ab02-48ae-b27e-f9ca0411c80d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(22)",
+      "targets": [
+        ["css=.button:nth-child(22)", "css:finder"],
+        ["xpath=//input[@value='AC']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[16]", "xpath:idRelative"],
+        ["xpath=//input[16]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "47d0ffa5-7f0d-4d24-a6bc-093ab790f4cf",
+      "comment": "",
+      "command": "click",
+      "target": "id=sqrt_btn",
+      "targets": [
+        ["id=sqrt_btn", "id"],
+        ["css=#sqrt_btn", "css:finder"],
+        ["xpath=//div[@id='sqrt_btn']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/div", "xpath:idRelative"],
+        ["xpath=//div[8]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "df5ce4ae-ee18-4238-9640-507db2663bca",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(10)",
+      "targets": [
+        ["css=.button:nth-child(10)", "css:finder"],
+        ["xpath=//input[@value='5']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[6]", "xpath:idRelative"],
+        ["xpath=//input[6]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c1abf5ee-1655-4cc5-baaa-0c95b8d7556a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(11)",
+      "targets": [
+        ["css=.button:nth-child(11)", "css:finder"],
+        ["xpath=//input[@value='6']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[7]", "xpath:idRelative"],
+        ["xpath=//input[7]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b27dc7d0-f870-4704-a201-af791acf361d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(22)",
+      "targets": [
+        ["css=.button:nth-child(22)", "css:finder"],
+        ["xpath=//input[@value='AC']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[16]", "xpath:idRelative"],
+        ["xpath=//input[16]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "59d95e5f-5068-4133-aa64-0922b77fc4a3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(10)",
+      "targets": [
+        ["css=.button:nth-child(10)", "css:finder"],
+        ["xpath=//input[@value='5']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[6]", "xpath:idRelative"],
+        ["xpath=//input[6]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "21aad09a-0c4d-4f90-8140-6853c46e2792",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(19)",
+      "targets": [
+        ["css=.button:nth-child(19)", "css:finder"],
+        ["xpath=//input[@value='+']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[14]", "xpath:idRelative"],
+        ["xpath=//input[14]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a0c8cad2-6765-4492-a0af-3678853398da",
+      "comment": "",
+      "command": "click",
+      "target": "css=.blue:nth-child(4)",
+      "targets": [
+        ["css=.blue:nth-child(4)", "css:finder"],
+        ["xpath=//input[@value='9']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[3]", "xpath:idRelative"],
+        ["xpath=//div[8]/input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "48475b9b-930c-4504-8668-c2ce5202d0e6",
+      "comment": "",
+      "command": "click",
+      "target": "id=equals_btn",
+      "targets": [
+        ["id=equals_btn", "id"],
+        ["css=#equals_btn", "css:finder"],
+        ["xpath=//input[@id='equals_btn']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[20]", "xpath:idRelative"],
+        ["xpath=//input[20]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5bcc45ef-9562-45c1-8710-5fd9c3ee70e5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(22)",
+      "targets": [
+        ["css=.button:nth-child(22)", "css:finder"],
+        ["xpath=//input[@value='AC']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[16]", "xpath:idRelative"],
+        ["xpath=//input[16]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5c4eaf3f-6cf3-47c1-8c0d-298916f0da49",
+      "comment": "",
+      "command": "click",
+      "target": "css=#sqrt_btn > div",
+      "targets": [
+        ["css=#sqrt_btn > div", "css:finder"],
+        ["xpath=//div[@id='sqrt_btn']/div", "xpath:idRelative"],
+        ["xpath=//div[8]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9279f876-399a-4d07-9aa6-068ef833ba92",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=#sqrt_btn > div",
+      "targets": [
+        ["css=#sqrt_btn > div", "css:finder"],
+        ["xpath=//div[@id='sqrt_btn']/div", "xpath:idRelative"],
+        ["xpath=//div[8]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "badbc5d1-20d1-4bd7-bc0c-dde076c78d02",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=#sqrt_btn > div",
+      "targets": [
+        ["css=#sqrt_btn > div", "css:finder"],
+        ["xpath=//div[@id='sqrt_btn']/div", "xpath:idRelative"],
+        ["xpath=//div[8]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5ef3331f-9166-40a4-9bb8-52e2c64ea0bd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(10)",
+      "targets": [
+        ["css=.button:nth-child(10)", "css:finder"],
+        ["xpath=//input[@value='5']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[6]", "xpath:idRelative"],
+        ["xpath=//input[6]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7708efd3-b9b7-4883-a095-56e9ed814708",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(17)",
+      "targets": [
+        ["css=.button:nth-child(17)", "css:finder"],
+        ["xpath=//input[@value='2']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[12]", "xpath:idRelative"],
+        ["xpath=//input[12]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "80d53212-b788-4ec8-804e-f87b15fceb80",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(22)",
+      "targets": [
+        ["css=.button:nth-child(22)", "css:finder"],
+        ["xpath=//input[@value='AC']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[16]", "xpath:idRelative"],
+        ["xpath=//input[16]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ffa8b5ea-40f9-4783-926b-17b1d757986a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.blue:nth-child(4)",
+      "targets": [
+        ["css=.blue:nth-child(4)", "css:finder"],
+        ["xpath=//input[@value='9']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[3]", "xpath:idRelative"],
+        ["xpath=//div[8]/input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8540a17e-788f-4c43-98df-4720f37abe72",
+      "comment": "",
+      "command": "click",
+      "target": "css=div:nth-child(9)",
+      "targets": [
+        ["css=div:nth-child(9)", "css:finder"],
+        ["xpath=//div[@id='calcbuttons']/div[8]", "xpath:idRelative"],
+        ["xpath=//div[8]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7db0d7ee-3dca-4105-8ec0-1cc9c693112e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(11)",
+      "targets": [
+        ["css=.button:nth-child(11)", "css:finder"],
+        ["xpath=//input[@value='6']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[7]", "xpath:idRelative"],
+        ["xpath=//input[7]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "63e58909-5765-4897-b865-43d9b39b908b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(24)",
+      "targets": [
+        ["css=.button:nth-child(24)", "css:finder"],
+        ["xpath=(//input[@value='0'])[2]", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[18]", "xpath:idRelative"],
+        ["xpath=//input[18]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "43048c18-b573-4f58-bc18-df4e41b7fde3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(18)",
+      "targets": [
+        ["css=.button:nth-child(18)", "css:finder"],
+        ["xpath=//input[@value='3']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[13]", "xpath:idRelative"],
+        ["xpath=//input[13]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3431f099-9674-4f6e-ae91-7bfbaa5ec391",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(17)",
+      "targets": [
+        ["css=.button:nth-child(17)", "css:finder"],
+        ["xpath=//input[@value='2']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[12]", "xpath:idRelative"],
+        ["xpath=//input[12]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ef485780-bbd3-4411-8b7e-0c80ebcd5b6b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(16)",
+      "targets": [
+        ["css=.button:nth-child(16)", "css:finder"],
+        ["xpath=//input[@value='1']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[11]", "xpath:idRelative"],
+        ["xpath=//input[11]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0351d0a5-11eb-4d2e-9789-2c1469df50cd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(19)",
+      "targets": [
+        ["css=.button:nth-child(19)", "css:finder"],
+        ["xpath=//input[@value='+']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[14]", "xpath:idRelative"],
+        ["xpath=//input[14]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bef9ddeb-5368-4485-99af-ccf5d8cfd2b4",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(9)",
+      "targets": [
+        ["css=.button:nth-child(9)", "css:finder"],
+        ["xpath=//input[@value='4']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[5]", "xpath:idRelative"],
+        ["xpath=//input[5]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "66605564-b0e9-4e2b-92a8-7edbf313f78e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.blue:nth-child(3)",
+      "targets": [
+        ["css=.blue:nth-child(3)", "css:finder"],
+        ["xpath=//input[@value='8']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[2]", "xpath:idRelative"],
+        ["xpath=//div[8]/input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "22f91cad-2bb1-4cff-97fe-79064ad3e040",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(10)",
+      "targets": [
+        ["css=.button:nth-child(10)", "css:finder"],
+        ["xpath=//input[@value='5']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[6]", "xpath:idRelative"],
+        ["xpath=//input[6]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "80b38967-7d73-44db-836c-7eb2c142342a",
+      "comment": "",
+      "command": "click",
+      "target": "css=div:nth-child(9)",
+      "targets": [
+        ["css=div:nth-child(9)", "css:finder"],
+        ["xpath=//div[@id='calcbuttons']/div[8]", "xpath:idRelative"],
+        ["xpath=//div[8]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "565b378c-a832-4eba-9611-b61dba7a886b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(18)",
+      "targets": [
+        ["css=.button:nth-child(18)", "css:finder"],
+        ["xpath=//input[@value='3']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[13]", "xpath:idRelative"],
+        ["xpath=//input[13]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f7704ab0-5c44-4d47-b816-142a7dafe0dc",
+      "comment": "",
+      "command": "click",
+      "target": "css=div:nth-child(9)",
+      "targets": [
+        ["css=div:nth-child(9)", "css:finder"],
+        ["xpath=//div[@id='calcbuttons']/div[8]", "xpath:idRelative"],
+        ["xpath=//div[8]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "65f254bb-941f-48ea-8496-a17547a24ef4",
+      "comment": "",
+      "command": "click",
+      "target": "css=.col-xl-3",
+      "targets": [
+        ["css=.col-xl-3", "css:finder"],
+        ["xpath=//div[2]/div[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "dc675f7d-bc91-4852-9906-c52ba78eb225",
+      "comment": "",
+      "command": "click",
+      "target": "id=equals_btn",
+      "targets": [
+        ["id=equals_btn", "id"],
+        ["css=#equals_btn", "css:finder"],
+        ["xpath=//input[@id='equals_btn']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[20]", "xpath:idRelative"],
+        ["xpath=//input[20]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1b26831d-64c2-4bb4-85b1-abf7d6639be1",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(22)",
+      "targets": [
+        ["css=.button:nth-child(22)", "css:finder"],
+        ["xpath=//input[@value='AC']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[16]", "xpath:idRelative"],
+        ["xpath=//input[16]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "61ecfd1b-1b94-41e1-8d28-889e7b9203cb",
+      "comment": "",
+      "command": "click",
+      "target": "css=.blue:nth-child(3)",
+      "targets": [
+        ["css=.blue:nth-child(3)", "css:finder"],
+        ["xpath=//input[@value='8']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[2]", "xpath:idRelative"],
+        ["xpath=//div[8]/input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b48b7a4f-bbe7-47fc-bcbe-bb695cdc2e96",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(10)",
+      "targets": [
+        ["css=.button:nth-child(10)", "css:finder"],
+        ["xpath=//input[@value='5']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[6]", "xpath:idRelative"],
+        ["xpath=//input[6]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f95aade1-c379-47c7-b163-cc8ef883bf32",
+      "comment": "",
+      "command": "click",
+      "target": "id=percent_btn",
+      "targets": [
+        ["id=percent_btn", "id"],
+        ["css=#percent_btn", "css:finder"],
+        ["xpath=//input[@id='percent_btn']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[4]", "xpath:idRelative"],
+        ["xpath=//div[8]/input[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e1546982-fddd-4748-918f-5d1f728126d6",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "id=percent_btn",
+      "targets": [
+        ["id=percent_btn", "id"],
+        ["css=#percent_btn", "css:finder"],
+        ["xpath=//input[@id='percent_btn']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[4]", "xpath:idRelative"],
+        ["xpath=//div[8]/input[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8e69432c-861b-48aa-9bb4-21ee5f36fb58",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "id=percent_btn",
+      "targets": [
+        ["id=percent_btn", "id"],
+        ["css=#percent_btn", "css:finder"],
+        ["xpath=//input[@id='percent_btn']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[4]", "xpath:idRelative"],
+        ["xpath=//div[8]/input[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0351b7f6-a27d-4b3c-b87f-ea1e8dbd29dc",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(11)",
+      "targets": [
+        ["css=.button:nth-child(11)", "css:finder"],
+        ["xpath=//input[@value='6']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[7]", "xpath:idRelative"],
+        ["xpath=//input[7]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6286f16b-aa1e-4172-a59e-50d8b9b62659",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.button:nth-child(11)",
+      "targets": [
+        ["css=.button:nth-child(11)", "css:finder"],
+        ["xpath=//input[@value='6']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[7]", "xpath:idRelative"],
+        ["xpath=//input[7]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "36c54886-ab6e-434b-bbcf-c80b9b3f3709",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.button:nth-child(11)",
+      "targets": [
+        ["css=.button:nth-child(11)", "css:finder"],
+        ["xpath=(//input[@value='6'])[2]", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[7]", "xpath:idRelative"],
+        ["xpath=//input[7]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "80186cbe-0916-4700-906f-0048caf6fb0c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.blue:nth-child(4)",
+      "targets": [
+        ["css=.blue:nth-child(4)", "css:finder"],
+        ["xpath=//input[@value='9']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[3]", "xpath:idRelative"],
+        ["xpath=//div[8]/input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "96ad18aa-c0eb-4301-bddf-921beb465cfe",
+      "comment": "",
+      "command": "click",
+      "target": "id=equals_btn",
+      "targets": [
+        ["id=equals_btn", "id"],
+        ["css=#equals_btn", "css:finder"],
+        ["xpath=//input[@id='equals_btn']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[20]", "xpath:idRelative"],
+        ["xpath=//input[20]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cafa4248-aeb1-4c39-a92b-86042aa6a74f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(22)",
+      "targets": [
+        ["css=.button:nth-child(22)", "css:finder"],
+        ["xpath=//input[@value='AC']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[16]", "xpath:idRelative"],
+        ["xpath=//input[16]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "eebeb301-1a4d-417c-aedd-f7dc5d1e2980",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["24eecb46-922f-4843-b831-d337aa241a28"]
+  }],
+  "urls": ["http://www.calculator.com/"],
+  "plugins": []
+}
